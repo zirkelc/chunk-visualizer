@@ -21,8 +21,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1(next@16.5.0(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       chunkdown:
-        specifier: ^3.6.2
-        version: 3.6.2
+        specifier: ^3.6.3
+        version: 3.6.3
       llamaindex:
         specifier: ^0.12.1
         version: 0.12.1(hono@4.13.18)(next@16.5.0(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(tree-sitter@0.22.4)(web-tree-sitter@0.24.7)(zod@4.6.7)
@@ -1172,8 +1172,8 @@ packages:
       zod:
         optional: true
 
-  chunkdown@3.6.2:
-    resolution: {integrity: sha512-L7rPjF9dWCLE5EVl0WuOkgPUCm8p+Hd+97Lf564gF34F0o1DtkTZsbXFFP17yR/2zVkhZzaeRKxYKbCyi4tkqA==}
+  chunkdown@3.6.3:
+    resolution: {integrity: sha512-pCj8mH1W9WsVHv9hur95ErQKDICWbGED7/OkPtBeTOE3d1VVIFmJNQFocqOpPiyzlwUyLSFPgBtXFoQWAA3EmA==}
 
   client-only@0.0.1:
     resolution: {integrity: sha512-IV3Ou0jSMzZrd3pZ48nLkT9DA7Ag1pnPzaiQhpW7c3RbcqqzvzzVu+L8gfqMp/8IM2MQtSiqaCxrrcfu8I8rMA==}
@@ -2937,11 +2937,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  chunkdown@3.6.2:
+  chunkdown@3.6.3:
     dependencies:
       mdast-util-from-markdown: 2.1.0
       mdast-util-gfm: 3.1.0
-      mdast-util-heading-range: 4.0.0
       mdast-util-to-markdown: 2.2.6
       mdast-util-to-string: 4.0.0
       micromark-extension-gfm: 3.0.0

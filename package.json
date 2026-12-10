@@ -14,7 +14,7 @@
     "@mastra/core": "^1.87.0",
     "@mastra/rag": "^2.8.3",
     "@vercel/analytics": "^2.0.1",
-    "chunkdown": "^3.6.2",
+    "chunkdown": "^3.6.3",
     "llamaindex": "^0.12.1",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-gfm": "^3.1.0",
